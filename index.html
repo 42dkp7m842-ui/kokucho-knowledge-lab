@@ -5,7 +5,7 @@
   <title>国税徴収法 Knowledge Lab | 理解・暗記・過去問</title>
   <meta name="description" content="国税徴収法の理論・復習・記述演習・過去問を一元管理する個人学習アプリ">
   <link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="app-icon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
-<style>#kokuchoCloudCheck{min-height:44px;font-size:12px;white-space:normal}#kokuchoCloudCheck[data-changed=true]{background:#28594d;color:white;border-color:#91c6b6}#kokucho-cloud-panel{margin:12px 0;padding:15px}#kokucho-cloud-panel[hidden],#kokucho-cloud-panel [hidden]{display:none!important}#kokucho-cloud-panel .cloud-actions{display:grid;gap:8px}#kokucho-cloud-panel button{min-height:44px}#kokucho-cloud-panel input{width:100%;min-height:44px;margin:5px 0}#kokucho-cloud-panel p{overflow-wrap:anywhere}</style></head>
+</head>
 <body>
   <div id="appShell">
     <aside class="sidebar">
@@ -24,14 +24,14 @@
       <div class="sidebar-bottom"><div class="sync-note"><span class="small-dot"></span>この端末内に保存中</div><span class="side-footnote">自動クラウド同期なし<br>定期的にJSONバックアップを</span></div>
     </aside>
     <div class="workspace">
-      <header class="topbar"><div class="top-left"><button id="mobileMenu" class="icon-btn mobile-only" aria-label="メニューを開く">☰</button><span id="crumb">学習ダッシュボード</span></div><div class="top-right"><span class="today" id="todayLabel"></span><button class="btn btn-line btn-sm" type="button" id="kokuchoCloudCheck">クラウド確認</button><button class="btn btn-primary btn-sm" id="quickReview">今日の復習 <span id="topDue">0</span></button></div></header>
+      <header class="topbar"><div class="top-left"><button id="mobileMenu" class="icon-btn mobile-only" aria-label="メニューを開く">☰</button><span id="crumb">学習ダッシュボード</span></div><div class="top-right"><span class="today" id="todayLabel"></span><button class="btn btn-primary btn-sm" id="quickReview">今日の復習 <span id="topDue">0</span></button></div></header>
       <main id="view" tabindex="-1"><div class="loading">学習データを読み込んでいます…</div></main>
     </div>
   </div>
   <nav class="bottom-nav" id="bottomNav" aria-label="モバイルナビゲーション"><button data-page="home"><span>▦</span>ホーム</button><button data-page="review"><span>▣</span>復習</button><button data-page="theory"><span>▤</span>理論</button><button data-page="past"><span>▧</span>過去問</button><button data-page="materials"><span>＋</span>追加</button></nav>
   <div class="modal-layer hidden" id="modalLayer" role="dialog" aria-modal="true"><div class="modal"><div id="modalBody"></div></div></div>
   <div id="toast" role="status" aria-live="polite"></div>
-  <script src="data.js"></script><script src="app.js?v=2.3"></script>
+  <script src="data.js"></script><script src="app.js?v=2.2"></script>
 <script defer src="return-nav.js"></script>
 </body>
 </html>
