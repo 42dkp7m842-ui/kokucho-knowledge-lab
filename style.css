@@ -7,3 +7,20 @@
 .review-body .cloze-text {white-space:pre-wrap;overflow-wrap:anywhere;font-size:18px;line-height:1.95;font-weight:650}
 
 .practice-timer{border:1px solid #dbe8eb;border-radius:10px;background:#f6fafb;padding:10px 13px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;font-size:12px;font-weight:700;color:#60798b}.practice-timer .timer{margin-left:auto;font-size:18px;color:#158a7e}@media(max-width:740px){.practice-timer{gap:8px}}
+
+/* 2027.01 UI refinement — appearance only; native scrolling and saved state preserved. */
+button,a,summary{touch-action:manipulation}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:700px){input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button,a,summary{transition:none!important}}
+/* Legal study: readable source text and quiet navy focus */
+:root{--bg:#f4f6f7;--muted:#586b7c;--line:#dce4e9;--shadow:0 3px 14px rgba(18,36,58,.045)}
+.sidebar .side-label,.side-footnote{color:#a0b7c8}
+.navitem{min-height:44px;border-radius:10px}
+.navitem.active{box-shadow:inset 3px 0 #62d3b9}
+.panel,.stat{border-radius:14px;box-shadow:var(--shadow)}
+.stat .value,.practice-timer .timer{font-variant-numeric:tabular-nums}
+.review-body .cloze-text{line-height:1.95;max-width:75ch}
+.review-actions button{min-height:48px;border-radius:10px}
+.material-info{min-width:0}
+@media(max-width:740px){.navitem{white-space:normal}.review-body .cloze-text{font-size:17px}.panel{border-radius:12px}}
