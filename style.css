@@ -44,3 +44,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid cur
 
 /* Product experience · 2027-01-01 */
 .feature-grid .hero{padding:clamp(22px,4vw,32px);border-radius:15px}.feature-grid .hero .eyebrow{font-size:13px;letter-spacing:.02em}.feature-grid .hero .hero-metrics{padding-top:16px;margin-top:18px;border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);gap:16px}.feature-grid .hero .btn-lg{font-weight:750}
+
+/* Task flow refinement */
+.theory-heading{font-size:1rem;font-weight:700;margin:12px 0}.theory-recall-help{font-size:14px;margin:0 0 12px;line-height:1.6}
