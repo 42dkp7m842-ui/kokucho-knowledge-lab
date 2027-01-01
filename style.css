@@ -47,3 +47,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid cur
 
 /* Task flow refinement */
 .theory-heading{font-size:1rem;font-weight:700;margin:12px 0}.theory-recall-help{font-size:14px;margin:0 0 12px;line-height:1.6}
+
+/* 2027.01 · workspace */
+.theory-inbox{margin:12px 0 18px}.theory-inbox summary{cursor:pointer;padding:12px 0;font-size:15px}.theory-inbox .topic-pick{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;background:transparent;color:inherit;text-align:left;padding:14px 0;border:0;border-top:1px solid color-mix(in srgb,currentColor 17%,transparent);cursor:pointer}.topic-pick b,.topic-pick small{display:block;line-height:1.55;overflow-wrap:anywhere}.topic-pick b{font-size:16px}.topic-pick span:last-child{flex:none;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
