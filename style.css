@@ -24,3 +24,20 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .review-actions button{min-height:48px;border-radius:10px}
 .material-info{min-width:0}
 @media(max-width:740px){.navitem{white-space:normal}.review-body .cloze-text{font-size:17px}.panel{border-radius:12px}}
+
+/* 2027-01-01 · Accessible interaction / responsive polish */
+/* Readable action states; no motion for users who request it. */
+button:enabled:active,a[role="button"]:active{filter:brightness(.92)}
+button:disabled,[aria-disabled="true"]{cursor:not-allowed}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(pointer:coarse){
+ input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=hidden]),select,textarea{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){button,a,summary{transition:none!important;animation:none!important}}
+
+.hero h2{font-size:clamp(23px,4.5vw,32px);line-height:1.4}
+.hero .btn-lg{min-height:48px;white-space:normal;line-height:1.45}
+.grid-stats>div{min-width:0;overflow-wrap:anywhere}
+.stat .hint{font-size:12px;line-height:1.5}
+.review-actions .grade-btn{min-height:52px;white-space:normal;line-height:1.4}
+@media(max-width:480px){.hero .btn-lg{width:100%}.review-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.grid-stats{gap:7px}.grid-stats .stat{padding-inline:8px}.modal{max-height:calc(100dvh - 24px - env(safe-area-inset-bottom));overscroll-behavior:contain}}

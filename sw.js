@@ -1,4 +1,4 @@
-const CACHE='kokucho-lab-v2.4-action';
+const CACHE='kokucho-lab-v2.5-responsive';
 const FILES=['return-nav.js','./','./index.html','./style.css','./app.js?v=2.2','./data.js','./icon.svg','./app-icon.png','./manifest.webmanifest'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("kokucho-lab-")&&k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});
