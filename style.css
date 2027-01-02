@@ -50,3 +50,14 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid cur
 
 /* 2027.01 · workspace */
 .theory-inbox{margin:12px 0 18px}.theory-inbox summary{cursor:pointer;padding:12px 0;font-size:15px}.theory-inbox .topic-pick{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;background:transparent;color:inherit;text-align:left;padding:14px 0;border:0;border-top:1px solid color-mix(in srgb,currentColor 17%,transparent);cursor:pointer}.topic-pick b,.topic-pick small{display:block;line-height:1.55;overflow-wrap:anywhere}.topic-pick b{font-size:16px}.topic-pick span:last-child{flex:none;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+/* Keep touch targets usable alongside the compact page title. */
+@media (max-width: 1024px), (pointer: coarse) {
+  .icon-btn, .btn, .link-btn { min-height: 44px; min-width: 44px; }
+  #mobileMenu { flex: 0 0 44px; align-items: center; justify-content: center; }
+  .top-left { min-width: 0; gap: 8px; }
+  #crumb { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .top-right { flex-shrink: 0; }
+  .topbar { gap: 8px; }
+  .link-btn { line-height: 1.45; }
+}
