@@ -1,6 +1,6 @@
-const CACHE='kokucho-lab-v2.8-studio';
-const FILES=['return-nav.js','./','./index.html','./style.css','./app.js?v=2.2','./data.js','./icon.svg','./app-icon.png','./manifest.webmanifest'];
-self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).catch(()=>{}));self.skipWaiting()});
+const CACHE='kokucho-lab-v2.9-exam';
+const FILES=['return-nav.js','./','./index.html','./style.css','./exam.js?v=1','./app.js?v=2.9','./data.js','./icon.svg','./app-icon.png','./manifest.webmanifest'];
+self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(url=>new Request(url,{cache:"reload"})))));self.skipWaiting()});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("kokucho-lab-")&&k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});
 self.addEventListener('fetch',event=>{
  if(event.request.method!=='GET')return;
