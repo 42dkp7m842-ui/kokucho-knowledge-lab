@@ -5,6 +5,16 @@
   <title>国税徴収法 Knowledge Lab | 理解・暗記・過去問</title>
   <meta name="description" content="国税徴収法の理論・復習・記述演習・過去問を一元管理する個人学習アプリ">
   <link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="app-icon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css?v=2.9.1">
+<style id="home-layout">
+.area-grid{scroll-margin-block-start:92px}
+
+#view>.intro:has(+.feature-grid){margin:0 0 14px;padding-block:2px}
+#view>.intro:has(+.feature-grid) h1{font-size:clamp(20px,4vw,28px);margin:0 0 4px}
+#view .feature-grid{gap:14px}#view .feature-grid .hero{padding:clamp(18px,4vw,30px);border-radius:18px}
+#view .feature-grid .hero h2{font-size:clamp(28px,5vw,40px);line-height:1.3;font-variant-numeric:tabular-nums}
+#view .feature-grid .hero button{min-height:48px}
+#view .area-grid{gap:8px}#view .area-grid>*{box-shadow:none;border-radius:12px}
+</style>
 </head>
 <body>
   <div id="appShell">
@@ -33,6 +43,6 @@
   <div id="toast" role="status" aria-live="polite"></div>
   <script src="data.js"></script><script src="./exam.js?v=1"></script><script src="app.js?v=2.9"></script>
 <script defer src="return-nav.js"></script>
-<script defer src="./daily-steps.js?v=1"></script>
+<script defer src="./daily-steps.js?v=2"></script>
 </body>
 </html>
